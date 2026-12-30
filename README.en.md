@@ -1,5 +1,7 @@
 # GPT Dragon Girl Pets · Multi-Character Codex/ChatGPT Pet Pack
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+
 [简体中文](README.md) · **English**
 
 White-haired, violet-eyed dragon girls here to work, wait, and celebrate with you. This community-made **Codex v2 multi-pet collection** includes both the classic **Chibi GPT Dragon Girl (`chatgpt-dragon-girl`)** and the derpy **Nerfed GPT Dragon Girl (`nerfed-gpt-dragon-girl`)**, using lossless transparent WebP sprite sheets with no API key required. Supports **single-pet installation** or **one-click install-all**, allowing both pets to coexist in Codex.
@@ -55,7 +57,7 @@ For desktop versions of Codex that support local v2 pets. Checked against Window
 
 ### Windows: PowerShell Installer (Single or Install-All)
 
-1. Download `gpt-dragon-girl-pets-v0.0.1.zip` from **Releases** and extract it (or extract the repository source ZIP).
+1. Download the latest bundle (e.g., `gpt-dragon-girl-pets-v0.0.2.zip`) from **Releases** and extract it (or extract the repository source ZIP).
 2. Open PowerShell in the extracted root folder and run:
 
    **Install all pets at once (default):**
@@ -127,11 +129,11 @@ Both pets use strict Codex v2 sprite sheets: **1536 × 2288** static lossless tr
 python -I tools/gen_previews.py
 
 # Build a reproducible combined release ZIP and SHA256SUMS.txt (Python stdlib only)
-python -I tools/build_release.py --version 0.0.1
+python -I tools/build_release.py --version 0.0.2
 ```
 
 ---
 
 ## License and Artwork
 
-Licensed under the [MIT License](LICENSE), covering code, documentation, sprite sheets, and preview assets included in this repository. Intermediate reference drawings, raw strips, and generation prompts are kept outside the repository in ignored `source/` directories and excluded from releases. This project is unaffiliated with OpenAI; product names and trademarks belong to their respective owners.
+Licensed under the [MIT + No Capture License (MITNC-1.1)](LICENSE) (SPDX: `LicenseRef-MITNC-1.1`, a source-available license, not OSI Open Source), covering code, documentation, sprite sheets, and preview assets included in this repository. Non-Excluded individuals, researchers, and teams receive MIT-style permissions to use, copy, modify, distribute, and commercialize the Work, while TDM and capture rights are reserved against Excluded Parties under Section 2. Intermediate reference drawings, raw strips, and generation prompts are kept outside the repository in ignored `source/` directories and excluded from releases. This project is unaffiliated with OpenAI; product names and trademarks belong to their respective owners.

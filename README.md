@@ -1,5 +1,7 @@
 # GPT小龙娘宠物 · Codex/ChatGPT 多形象宠物合集
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+
 **简体中文** · [English](README.en.md)
 
 白发、紫瞳的小龙娘，陪你工作、等待和庆祝。本仓库是一个社区制作的 **Codex v2 多角色自定义宠物合集**，同时收录 **元气 Q 版（GPT小龙娘）** 与 **降智呆萌版（降智GPT小龙娘）** 两套无损透明 WebP 图集，支持**单独安装**或**一键全部安装**并在宿主中共存切换，无需 API Key。
@@ -57,7 +59,7 @@ GitHub 页面若未自动播放 WebP 动画，可以下载项目并双击根目�
 
 ### Windows：脚本安装（支持一键全装与单独安装）
 
-1. 从本仓库 **Releases** 下载合集包 `gpt-dragon-girl-pets-v0.0.1.zip` 并解压；也可以直接下载仓库源码 ZIP。
+1. 从本仓库 **Releases** 下载最新合集包（如 `gpt-dragon-girl-pets-v0.0.2.zip`）并解压；也可以直接下载仓库源码 ZIP。
 2. 在解压后的根目录打开 PowerShell，按需执行：
 
    **一键安装全部角色（默认）：**
@@ -136,11 +138,11 @@ GitHub 页面若未自动播放 WebP 动画，可以下载项目并双击根目�
 python -I tools/gen_previews.py
 
 # 构建可复现合集 Release ZIP 与 SHA256SUMS.txt（仅需 Python 标准库）
-python -I tools/build_release.py --version 0.0.1
+python -I tools/build_release.py --version 0.0.2
 ```
 
 ---
 
 ## 许可证与素材说明
 
-采用 [MIT License](LICENSE)，覆盖本仓库代码、文档及项目提供的宠物图集与展示素材。角色宠物图集基于社区公开角色设定使用 AI 图像生成与后期规范化制作；原始参考草图、生成中间稿与提示词均隔离在未入库的本地 `source/` 目录，不包含在公开仓库与 Release ZIP 中。本项目与 OpenAI 无隶属关系，相关产品名称与商标属于各自权利人。
+采用 [MIT + No Capture License (MITNC-1.1)](LICENSE)（SPDX: `LicenseRef-MITNC-1.1`，源码可用协议，非 OSI 开源协议），覆盖本仓库代码、文档及项目提供的宠物图集与展示素材。对所有非排除方（包括个人用户、研究者、独立开发者与普通团队），本协议授予与 MIT 同等的自由使用、复制、修改、分发与商用权限，同时依法保留文本与数据挖掘权利（TDM）以防止不对称限制研究或 VIP 封闭门控的 AI 机构无偿抓取。角色宠物图集基于社区公开角色设定使用 AI 图像生成与后期规范化制作；原始参考草图、生成中间稿与提示词均隔离在未入库的本地 `source/` 目录，不包含在公开仓库与 Release ZIP 中。本项目与 OpenAI 无隶属关系，相关产品名称与商标属于各自权利人。

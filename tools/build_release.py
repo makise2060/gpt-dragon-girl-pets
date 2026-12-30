@@ -73,7 +73,7 @@ def validate(files: list[str]) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--version', default='0.0.1')
+    parser.add_argument('--version', default='0.0.2')
     args = parser.parse_args()
     if not re.fullmatch(r'[0-9]+\.[0-9]+\.[0-9]+(?:-[A-Za-z0-9.-]+)?', args.version):
         parser.error('Version must be a semantic version such as 0.0.1')
